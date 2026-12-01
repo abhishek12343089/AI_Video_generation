@@ -1,0 +1,12 @@
+# Environment files
+.env
+backend/.env
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Kokoro AI models
+backend/kokoro/*.onnx
+backend/kokoro/*.bin
+backend/projects

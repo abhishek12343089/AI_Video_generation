@@ -1,0 +1,13 @@
+{
+  "name": "faceless-shorts-gemini-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Video-Generation Agent powered by Google Gemini, Node.js/Express, React, and the faceless-shorts skill (Zero MongoDB)",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start": "cd backend && npm start",
+    "selftest": "node backend/src/selftest.js"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "faceless-shorts-agent-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Gemini AI Video Agent Backend with Custom Agent Loop, Skill Loader, Zod Tool Executor, BullMQ/In-Memory Queue, and JSON File Store",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "selftest": "node src/selftest.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "adm-zip": "^0.5.16",
+    "bullmq": "^5.34.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "execa": "^9.5.2",
+    "express": "^4.21.2",
+    "ioredis": "^5.4.2",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.77.0",
+    "zod": "^3.24.1"
+  }
+}
